@@ -81,7 +81,7 @@ export default function Home() {
               </h1>
               <p className="mt-6 text-2xl font-bold">HI + AI + QA</p>
               <p className="mt-2 text-lg text-white/90">
-                Für präzise Inhalte und professionelle Qualität
+                Für präzise Inhalte und professionelle KI-Qualität
               </p>
               <Button
                 size="lg"
